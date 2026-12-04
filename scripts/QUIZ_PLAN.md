@@ -22,3 +22,11 @@ Already done 27 Nov: split of unreleased quizzes into 10-question quizzes; bias 
 Tools: `python3 scripts/check_banks.py <first quiz no>` lists problems; `scripts/apply_bias_patch.py <file>`
 (dict P: id -> 4 options) and `scripts/patch_one.py <file>` (dict E: id -> {index: text}) apply rewrites;
 `python3 scripts/build_ics.py` after any schedule.json change.
+
+## Revised 4 Dec 2026 (Prasun): exam-week pause, final week, then PYQ and stop
+
+No releases 5–9 Dec. Remaining quizzes (NET #22–24, BCA #23–39) spread over 10–16 Dec, about 3 a day:
+NET 09:00 on 10, 13 and 16 Dec; BCA 11:00/15:00/19:00 on the other days, 11:00/15:00 on 10 and 13 Dec, 11:00 on 16 Dec.
+AA/ML/IOT: no new quizzes. When Prasun uploads his end-sem papers, add each as that subject's
+"PYQ — End-Sem 2026" quiz (released on upload). After the PYQs the quiz series stops; write no further quizzes.
+Open: NET/BCA #22–39 still carry the longest-correct-option bias (75 items per check_banks.py 22).

@@ -323,8 +323,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nss-quiz-day22@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261207T033000Z
-DTEND:20261207T034500Z
+DTSTART:20261210T033000Z
+DTEND:20261210T034500Z
 SUMMARY:Networking Quiz #22 is live
 DESCRIPTION:Networking quiz #22 (10 questions) is now open: https://prasunc
  haturvedi.in/quiz/net/
@@ -338,8 +338,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nss-quiz-day23@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261214T033000Z
-DTEND:20261214T034500Z
+DTSTART:20261213T033000Z
+DTEND:20261213T034500Z
 SUMMARY:Networking Quiz #23 is live
 DESCRIPTION:Networking quiz #23 (10 questions) is now open: https://prasunc
  haturvedi.in/quiz/net/
@@ -353,8 +353,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nss-quiz-day24@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261221T033000Z
-DTEND:20261221T034500Z
+DTSTART:20261216T033000Z
+DTEND:20261216T034500Z
 SUMMARY:Networking Quiz #24 is live
 DESCRIPTION:Networking quiz #24 (10 questions) is now open: https://prasunc
  haturvedi.in/quiz/net/
@@ -833,8 +833,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day23@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261205T053000Z
-DTEND:20261205T054500Z
+DTSTART:20261210T053000Z
+DTEND:20261210T054500Z
 SUMMARY:Blockchain & Access Control Quiz #23 is live
 DESCRIPTION:Blockchain & Access Control quiz #23 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -848,8 +848,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day24@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261206T053000Z
-DTEND:20261206T054500Z
+DTSTART:20261210T093000Z
+DTEND:20261210T094500Z
 SUMMARY:Blockchain & Access Control Quiz #24 is live
 DESCRIPTION:Blockchain & Access Control quiz #24 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -863,8 +863,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day25@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261207T053000Z
-DTEND:20261207T054500Z
+DTSTART:20261211T053000Z
+DTEND:20261211T054500Z
 SUMMARY:Blockchain & Access Control Quiz #25 is live
 DESCRIPTION:Blockchain & Access Control quiz #25 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -878,8 +878,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day26@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261208T053000Z
-DTEND:20261208T054500Z
+DTSTART:20261211T093000Z
+DTEND:20261211T094500Z
 SUMMARY:Blockchain & Access Control Quiz #26 is live
 DESCRIPTION:Blockchain & Access Control quiz #26 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -893,8 +893,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day27@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261209T053000Z
-DTEND:20261209T054500Z
+DTSTART:20261211T133000Z
+DTEND:20261211T134500Z
 SUMMARY:Blockchain & Access Control Quiz #27 is live
 DESCRIPTION:Blockchain & Access Control quiz #27 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -908,8 +908,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day28@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261210T053000Z
-DTEND:20261210T054500Z
+DTSTART:20261212T053000Z
+DTEND:20261212T054500Z
 SUMMARY:Blockchain & Access Control Quiz #28 is live
 DESCRIPTION:Blockchain & Access Control quiz #28 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -923,8 +923,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day29@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261211T053000Z
-DTEND:20261211T054500Z
+DTSTART:20261212T093000Z
+DTEND:20261212T094500Z
 SUMMARY:Blockchain & Access Control Quiz #29 is live
 DESCRIPTION:Blockchain & Access Control quiz #29 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -938,8 +938,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day30@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261212T053000Z
-DTEND:20261212T054500Z
+DTSTART:20261212T133000Z
+DTEND:20261212T134500Z
 SUMMARY:Blockchain & Access Control Quiz #30 is live
 DESCRIPTION:Blockchain & Access Control quiz #30 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -968,8 +968,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day32@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261214T053000Z
-DTEND:20261214T054500Z
+DTSTART:20261213T093000Z
+DTEND:20261213T094500Z
 SUMMARY:Blockchain & Access Control Quiz #32 is live
 DESCRIPTION:Blockchain & Access Control quiz #32 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -983,8 +983,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day33@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261215T053000Z
-DTEND:20261215T054500Z
+DTSTART:20261214T053000Z
+DTEND:20261214T054500Z
 SUMMARY:Blockchain & Access Control Quiz #33 is live
 DESCRIPTION:Blockchain & Access Control quiz #33 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -998,8 +998,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day34@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261216T053000Z
-DTEND:20261216T054500Z
+DTSTART:20261214T093000Z
+DTEND:20261214T094500Z
 SUMMARY:Blockchain & Access Control Quiz #34 is live
 DESCRIPTION:Blockchain & Access Control quiz #34 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -1013,8 +1013,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day35@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261217T053000Z
-DTEND:20261217T054500Z
+DTSTART:20261214T133000Z
+DTEND:20261214T134500Z
 SUMMARY:Blockchain & Access Control Quiz #35 is live
 DESCRIPTION:Blockchain & Access Control quiz #35 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -1028,8 +1028,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day36@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261218T053000Z
-DTEND:20261218T054500Z
+DTSTART:20261215T053000Z
+DTEND:20261215T054500Z
 SUMMARY:Blockchain & Access Control Quiz #36 is live
 DESCRIPTION:Blockchain & Access Control quiz #36 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -1043,8 +1043,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day37@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261219T053000Z
-DTEND:20261219T054500Z
+DTSTART:20261215T093000Z
+DTEND:20261215T094500Z
 SUMMARY:Blockchain & Access Control Quiz #37 is live
 DESCRIPTION:Blockchain & Access Control quiz #37 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -1058,8 +1058,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day38@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261220T053000Z
-DTEND:20261220T054500Z
+DTSTART:20261215T133000Z
+DTEND:20261215T134500Z
 SUMMARY:Blockchain & Access Control Quiz #38 is live
 DESCRIPTION:Blockchain & Access Control quiz #38 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/
@@ -1073,8 +1073,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bca-quiz-day39@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261221T053000Z
-DTEND:20261221T054500Z
+DTSTART:20261216T053000Z
+DTEND:20261216T054500Z
 SUMMARY:Blockchain & Access Control Quiz #39 is live
 DESCRIPTION:Blockchain & Access Control quiz #39 (10 questions) is now open
  : https://prasunchaturvedi.in/quiz/bca/

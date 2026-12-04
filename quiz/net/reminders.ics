@@ -323,8 +323,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nss-quiz-day22@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261207T033000Z
-DTEND:20261207T034500Z
+DTSTART:20261210T033000Z
+DTEND:20261210T034500Z
 SUMMARY:Networking Quiz #22 is live
 DESCRIPTION:Networking quiz #22 (10 questions) is now open: https://prasunc
  haturvedi.in/quiz/net/
@@ -338,8 +338,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nss-quiz-day23@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261214T033000Z
-DTEND:20261214T034500Z
+DTSTART:20261213T033000Z
+DTEND:20261213T034500Z
 SUMMARY:Networking Quiz #23 is live
 DESCRIPTION:Networking quiz #23 (10 questions) is now open: https://prasunc
  haturvedi.in/quiz/net/
@@ -353,8 +353,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nss-quiz-day24@prasunchaturvedi.in
 DTSTAMP:20261124T000000Z
-DTSTART:20261221T033000Z
-DTEND:20261221T034500Z
+DTSTART:20261216T033000Z
+DTEND:20261216T034500Z
 SUMMARY:Networking Quiz #24 is live
 DESCRIPTION:Networking quiz #24 (10 questions) is now open: https://prasunc
  haturvedi.in/quiz/net/
