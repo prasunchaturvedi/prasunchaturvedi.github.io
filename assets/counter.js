@@ -18,3 +18,11 @@
     })
     .catch(function () {});
 })();
+
+/* Hide "New" badges after their data-new-until date. */
+(function () {
+  var today = new Date().toISOString().slice(0, 10);
+  document.querySelectorAll("[data-new-until]").forEach(function (el) {
+    if (el.getAttribute("data-new-until") < today) el.remove();
+  });
+})();
